@@ -1,0 +1,5 @@
+GLMON1
+mode=off
+version=3
+importance=info
+update_override=0
