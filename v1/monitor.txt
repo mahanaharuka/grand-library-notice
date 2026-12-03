@@ -1,15 +1,15 @@
 GLMON1
 mode=notice
-version=7
+version=8
 importance=update
 world_build=145
 update_override=0
 progress=off
 chart_type=off
 event_id=210
-event_on_join=1
-sound_voice=1
-sound_seq=chime,update,books_added
+event_on_join=0
+sound_voice=0
+sound_seq=none
 ja.kicker=大図書館・お知らせ
 ja.title=本日（12月4日）中に、大型アップデートを予定しています
 ja.subtitle=人が書いた本を約 1.1 万冊、新しく並べました（12月3日）
