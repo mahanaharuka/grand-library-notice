@@ -1,15 +1,13 @@
 GLMON1
-mode=notice
-version=9
+# 送り台 1.1.0・2026-12-04 18:39・モニターを消す
+mode=off
+version=10
 importance=update
-world_build=145
 update_override=0
 progress=off
-chart_type=off
-event_id=211
-event_on_join=0
-sound_voice=0
-sound_seq=none
+show_always=0
+show_after_join=45
+show_after_event=60
 ja.kicker=大図書館・お知らせ
 ja.title=本日（12月4日）中に、大型アップデートを予定しています
 ja.subtitle=いま作っているもの（できたものから順にお届けします）
